@@ -1,0 +1,24 @@
+{
+    "employee_name": "Ritesh",
+    "trip": {
+        "from": "Pune",
+        "to": "Bangalore"
+    },
+    "expenses": [
+        {
+            "category": "Hotel",
+            "amount": 7000,
+            "receipt_available": true
+        },
+        {
+            "category": "Food",
+            "amount": 3000,
+            "receipt_available": true
+        },
+        {
+            "category": "Taxi",
+            "amount": 1000,
+            "receipt_available": false
+        }
+    ]
+}
